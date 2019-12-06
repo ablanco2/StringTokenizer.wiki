@@ -1,0 +1,14 @@
+<table>
+  <tr>
+    <th>Métodos</th>
+    <th>Descripcion</th>
+  </tr>
+  <tr>
+    <td>HasMoreTokens()</td>
+    <td>....</td>
+  </tr>
+  <tr>
+    <td>HasMoreTokens()</td>
+    <td>....</td>
+  </tr>
+</table>
